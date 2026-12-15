@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8">
+        <title>CameraMan</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <main class="card">
+            <p class="brand">CAMERAMAN</p>
+            <h1>Запис до фотостудії</h1>
+            <p class="subtitle">Оберіть тип фотосесії, залиште контакти, і ми вас кинемо</p>
+            <form id="booking-form" novalidate>
+                <div class="field">
+                    <label>Ім'я</label>
+                    <input id="username" type="text" name="username" placeholder="Ім'я">
+                    <small id="username-error" class="error"></small>
+                </div>
+                <div class="field">
+                    <label>Електронна пошта</label>
+                    <input id="email" type="text" name="email" placeholder="example@gmail.com">
+                    <small id="email-error" class="error"></small>
+                </div>
+                <div class="field">
+                    <label>Тип фотосесії</label>
+                    <input id="session" type="text" name="session" placeholder="Портретна">
+                    <small id="session-error" class="error"></small>
+                </div>
+                <div class="field">
+                    <label>Код заявки</label>
+                    <input id="code" type="text" name="code" placeholder="Код заявки">
+                    <small class="hint">Приклад коду: CM29</small>
+                    <small id="code-error" class="error"></small>
+                </div>
+
+                <div class="field">
+                    <label class="terms"><input id="terms" type="checkbox">Я погоджуюсь з умовами студії</label>
+                    <small id="terms-error" class="error"></small>
+                </div>
+
+                <button type="submit" class="submit">Записатися на зйомку</button>
+                <p id="result"></p>
+            </form>
+        </main>
+        <script src="script.js"></script>
+    </body>
+</html>

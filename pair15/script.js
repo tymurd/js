@@ -28,7 +28,6 @@ function validateUsername() {
 }
 
 function validateEmail() {
-    // The email input is type="text", so checkValidity() would always pass; check the format ourselves
     let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailPattern.test(email.value.trim())) {
         return showError(email, '#email-error', 'Please enter a valid email');
@@ -87,7 +86,6 @@ email.addEventListener('input', function() {
 password.addEventListener('input', function() {
     result.textContent = '';
     validatePassword();
-    // Re-check the confirmation whenever it has been filled, so it updates both ways
     if (confirmPassword.value !== '') {
         validateConfirmPassword();
     }
